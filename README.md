@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/name-braille.gif" width="640" alt="Diego Ayala in animated braille dots" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" />
