@@ -5,12 +5,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/banner.gif" width="640" alt="Animated dark fantasy banner" />
+  <img src="assets/animacion.gif" width="640" alt="ASCII animation" />
 </p>
 
 <p align="center">
-  <img src="assets/name-braille.gif" width="640" alt="Diego Ayala in animated braille dots" />
+  <img src="assets/banner.gif" width="640" alt="Animated dark fantasy banner" />
 </p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />

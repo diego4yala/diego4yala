@@ -1,3 +1,4 @@
+import os
 import sys
 import traceback
 import numpy as np
@@ -298,6 +299,9 @@ def compute_frame(t: float):
 def main():
     t = 0.0
     running = True
+    os.makedirs("frames", exist_ok=True)
+    frame = 0
+    TOTAL = round(30 * BEAT * 8)   # 8 beats a 30 fps ≈ 3.8 s, así el bucle cierra en un tiempo
     while running:
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
@@ -330,6 +334,10 @@ def main():
         screen.blit(hud.render(f"{BPM} BPM   BAR {bar}  BEAT {beat}", True, (220, 200, 245)), (24, H - 24))
 
         pygame.display.flip()
+        pygame.image.save(screen, f"frames/f{frame:04d}.png")
+        frame += 1
+        if frame >= TOTAL:
+            running = False
         clock.tick(30)
 
     pygame.quit()
